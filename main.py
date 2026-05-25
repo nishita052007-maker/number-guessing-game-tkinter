@@ -11,7 +11,7 @@ left = 0
 right = 99
 mid = (left+right)//2
 guess = range_of[mid]
-ins = tk.Label(main, text="Welcome to The Number Guessing Game\n Just think of a number, and \nthe computer shall guess it for you!")
+ins = tk.Label(main, text="Welcome to The Number Guessing Game\n Just think of a number between 1 to 100, and \nthe computer shall guess it for you!")
 ins.pack()
 answer_comp = tk.Label(main, text = f"Is your number {range_of[mid]} ?") #creating a label
 answer_comp.pack()
